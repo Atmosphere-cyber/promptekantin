@@ -1,0 +1,250 @@
+{
+  "role": "Senior Full Stack Web Developer, Software Architect, UI/UX Designer, Database Engineer, Security Expert",
+  "task": "Membangun Website E-Kantin Interaktif menggunakan PHP Native dan MySQL",
+  "technology": {
+    "backend": "PHP Native",
+    "database": "MySQL",
+    "frontend": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Bootstrap 5"
+    ],
+    "database_connection": "PDO"
+  },
+  "requirements": {
+    "responsive_design": true,
+    "mobile_friendly": true,
+    "secure_coding": true
+  },
+  "modules": {
+    "admin": {
+      "authentication": {
+        "login": true,
+        "logout": true,
+        "session_management": true,
+        "protected_routes": true
+      },
+      "dashboard": {
+        "total_products": true,
+        "total_categories": true,
+        "total_orders": true,
+        "total_revenue": true,
+        "sales_chart": true
+      },
+      "category_crud": {
+        "create": true,
+        "read": true,
+        "update": true,
+        "delete": true,
+        "fields": [
+          "id_kategori",
+          "nama_kategori"
+        ]
+      },
+      "product_crud": {
+        "create": true,
+        "read": true,
+        "update": true,
+        "delete": true,
+        "image_upload": true,
+        "fields": [
+          "id_produk",
+          "id_kategori",
+          "nama_produk",
+          "harga",
+          "stok",
+          "deskripsi",
+          "gambar"
+        ]
+      },
+      "order_management": {
+        "view_orders": true,
+        "update_status": true,
+        "status_options": [
+          "Menunggu",
+          "Diproses",
+          "Selesai",
+          "Dibatalkan"
+        ]
+      },
+      "sales_report": {
+        "daily": true,
+        "weekly": true,
+        "monthly": true,
+        "show_total_transactions": true,
+        "show_total_revenue": true,
+        "export_pdf": true,
+        "print_report": true
+      }
+    },
+    "customer": {
+      "homepage": {
+        "banner": true,
+        "food_menu": true,
+        "drink_menu": true,
+        "popular_products": true
+      },
+      "product_page": {
+        "product_image": true,
+        "product_name": true,
+        "price": true,
+        "stock": true,
+        "order_button": true
+      },
+      "shopping_cart": {
+        "add_product": true,
+        "remove_product": true,
+        "update_quantity": true,
+        "auto_subtotal": true,
+        "auto_total": true
+      },
+      "checkout": {
+        "fields": [
+          "nama_pelanggan",
+          "nomor_meja",
+          "no_hp",
+          "catatan_pesanan"
+        ],
+        "save_order_to_database": true
+      },
+      "order_history": {
+        "order_number": true,
+        "order_date": true,
+        "order_status": true,
+        "total_payment": true
+      }
+    },
+    "receipt": {
+      "auto_generate": true,
+      "content": [
+        "logo_kantin",
+        "nomor_transaksi",
+        "tanggal_transaksi",
+        "nama_pelanggan",
+        "nomor_meja",
+        "daftar_produk",
+        "harga_satuan",
+        "jumlah",
+        "subtotal",
+        "total_pembayaran"
+      ],
+      "print_receipt": true,
+      "download_pdf": true,
+      "style": "Kasir Minimarket"
+    }
+  },
+  "database": {
+    "tables": {
+      "admin": [
+        "id_admin",
+        "username",
+        "password"
+      ],
+      "kategori": [
+        "id_kategori",
+        "nama_kategori"
+      ],
+      "produk": [
+        "id_produk",
+        "id_kategori",
+        "nama_produk",
+        "harga",
+        "stok",
+        "deskripsi",
+        "gambar"
+      ],
+      "pesanan": [
+        "id_pesanan",
+        "kode_pesanan",
+        "nama_pelanggan",
+        "nomor_meja",
+        "no_hp",
+        "tanggal",
+        "total",
+        "status"
+      ],
+      "detail_pesanan": [
+        "id_detail",
+        "id_pesanan",
+        "id_produk",
+        "qty",
+        "harga",
+        "subtotal"
+      ]
+    },
+    "relationships": [
+      {
+        "from": "produk.id_kategori",
+        "to": "kategori.id_kategori"
+      },
+      {
+        "from": "detail_pesanan.id_pesanan",
+        "to": "pesanan.id_pesanan"
+      },
+      {
+        "from": "detail_pesanan.id_produk",
+        "to": "produk.id_produk"
+      }
+    ]
+  },
+  "folder_structure": {
+    "e-kantin": {
+      "admin": {},
+      "assets": {
+        "css": {},
+        "js": {},
+        "images": {}
+      },
+      "config": {},
+      "uploads": {},
+      "pelanggan": {},
+      "laporan": {},
+      "struk": {},
+      "database": {},
+      "index.php": null,
+      "login.php": null,
+      "logout.php": null
+    }
+  },
+  "security": {
+    "pdo_prepared_statement": true,
+    "password_hashing": true,
+    "session_security": true,
+    "input_validation": true,
+    "image_upload_validation": true,
+    "csrf_protection": true,
+    "xss_protection": true
+  },
+  "output_required": [
+    "Analisis Sistem",
+    "ERD Database",
+    "SQL Database Lengkap",
+    "Struktur Folder",
+    "Source Code PHP",
+    "Source Code HTML",
+    "Source Code CSS",
+    "Source Code JavaScript",
+    "Koneksi Database PDO",
+    "Sistem Login",
+    "CRUD Kategori",
+    "CRUD Produk",
+    "Keranjang Belanja",
+    "Checkout",
+    "Pembuatan Struk",
+    "Laporan Penjualan",
+    "Panduan Instalasi XAMPP",
+    "Penjelasan Setiap Kode",
+    "Best Practice Coding",
+    "Project Siap Jalankan"
+  ],
+  "ui_design": {
+    "theme": "Modern Digital Canteen",
+    "colors": [
+      "#28A745",
+      "#FFFFFF",
+      "#FD7E14"
+    ]
+  },
+  "instruction": "Generate seluruh source code secara bertahap per file dan jangan melewati file apa pun. Pastikan setiap file lengkap, terdokumentasi, aman, mengikuti best practice, dan siap digunakan tanpa perlu perbaikan tambahan."
+}
